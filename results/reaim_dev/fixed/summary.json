@@ -1,0 +1,17 @@
+{
+ "task1|{\"kind\": \"none\"}": {
+  "success": 17,
+  "n": 20,
+  "rate": 0.85
+ },
+ "task2|{\"kind\": \"none\"}": {
+  "success": 6,
+  "n": 20,
+  "rate": 0.3
+ },
+ "task3|{\"kind\": \"none\"}": {
+  "success": 13,
+  "n": 20,
+  "rate": 0.65
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "checkpoint": "models/last_r1/LaST-R1-Warmup/last-r1-warmup-libero_object-oneshot",
+ "suite": "libero_object",
+ "tasks": "0,7,8",
+ "trials": "0-49",
+ "parallel": 16,
+ "max_steps": 320,
+ "render": "egl",
+ "perturb": "",
+ "video": "all",
+ "strategy": "none",
+ "fixed_sequence": "return_home,return_home",
+ "max_recoveries": 2,
+ "dtype": "auto",
+ "init_dir": "configs/region_inits/r5",
+ "out": "results/last_r1/gen_sft_r5",
+ "perturbs": [
+  {
+   "kind": "none"
+  }
+ ],
+ "argv": [
+  "robopilot/eval_vla.py",
+  "--checkpoint",
+  "models/last_r1/LaST-R1-Warmup/last-r1-warmup-libero_object-oneshot",
+  "--out",
+  "results/last_r1/gen_sft_r5",
+  "--init-dir",
+  "configs/region_inits/r5",
+  "--tasks",
+  "0,7,8",
+  "--trials",
+  "0-49"
+ ]
+}

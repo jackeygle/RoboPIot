@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.cache/
+.lastr1/
+.lastr1_v100/
+.sim/
+vendor/
+vendor_dl/
+models/
+logs/
+results/last_r1/
+results/ground/

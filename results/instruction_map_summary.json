@@ -1,0 +1,11 @@
+{
+ "model": "/tmp/models--Qwen--Qwen3.8-27B/snapshots/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+ "device": "NVIDIA A100-SXM4-80GB",
+ "n_gpus": 1,
+ "mappable_correct": 33,
+ "mappable_n": 34,
+ "unmappable_rejected": 8,
+ "unmappable_n": 8,
+ "unparsed": 0,
+ "median_seconds": 0.226
+}

@@ -1,0 +1,156 @@
+{
+ "qwen8b_dv|c1024|pixel|centre@0.02": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 24.34,
+  "p90_cm": 28.86,
+  "within_2cm": 0.0,
+  "by_task_median_cm": {
+   "4": 14.69,
+   "5": 25.13,
+   "6": 28.36,
+   "9": 21.43
+  }
+ },
+ "qwen8b_dv|c1024|pixel|centre@0.04": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 26.4,
+  "p90_cm": 31.2,
+  "within_2cm": 0.0,
+  "by_task_median_cm": {
+   "4": 17.52,
+   "5": 27.06,
+   "6": 30.75,
+   "9": 23.46
+  }
+ },
+ "qwen8b_dv|c1024|pixel|centre@0.06": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 28.47,
+  "p90_cm": 33.62,
+  "within_2cm": 0.0,
+  "by_task_median_cm": {
+   "4": 20.34,
+   "5": 28.94,
+   "6": 33.19,
+   "9": 25.46
+  }
+ },
+ "qwen8b_dv|c1024|pixel|box_model": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 29.34,
+  "p90_cm": 30.32,
+  "within_2cm": 0.0,
+  "by_task_median_cm": {
+   "4": 27.12,
+   "5": 29.67,
+   "6": 29.65,
+   "9": 29.61
+  },
+  "height_cm_median_by_task": {
+   "4": 20.8,
+   "5": 13.2,
+   "6": 6.0,
+   "9": 19.4
+  }
+ },
+ "qwen8b_dv|c1024|pixel|bbox_geometry": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 31.32,
+  "p90_cm": 32.44,
+  "within_2cm": 0.0,
+  "by_task_median_cm": {
+   "4": 29.1,
+   "5": 31.89,
+   "6": 31.76,
+   "9": 31.17
+  },
+  "height_cm_median_by_task": {
+   "4": 24.3,
+   "5": 18.2,
+   "6": 9.5,
+   "9": 23.4
+  }
+ },
+ "qwen8b_dv|c1024|norm1000|centre@0.02": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 6.0,
+  "p90_cm": 9.85,
+  "within_2cm": 0.21,
+  "by_task_median_cm": {
+   "4": 9.55,
+   "5": 2.95,
+   "6": 1.75,
+   "9": 6.49
+  }
+ },
+ "qwen8b_dv|c1024|norm1000|centre@0.04": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 4.8,
+  "p90_cm": 6.19,
+  "within_2cm": 0.24,
+  "by_task_median_cm": {
+   "4": 5.95,
+   "5": 0.45,
+   "6": 5.03,
+   "9": 3.59
+  }
+ },
+ "qwen8b_dv|c1024|norm1000|centre@0.06": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 2.63,
+  "p90_cm": 8.51,
+  "within_2cm": 0.225,
+  "by_task_median_cm": {
+   "4": 2.34,
+   "5": 2.78,
+   "6": 8.3,
+   "9": 0.74
+  }
+ },
+ "qwen8b_dv|c1024|norm1000|box_model": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 1.12,
+  "p90_cm": 1.98,
+  "within_2cm": 0.9,
+  "by_task_median_cm": {
+   "4": 1.65,
+   "5": 0.88,
+   "6": 1.08,
+   "9": 1.06
+  },
+  "height_cm_median_by_task": {
+   "4": 12.9,
+   "5": 7.6,
+   "6": 3.1,
+   "9": 12.1
+  }
+ },
+ "qwen8b_dv|c1024|norm1000|bbox_geometry": {
+  "n": 200,
+  "parse_fail": 0,
+  "median_cm": 2.5,
+  "p90_cm": 3.74,
+  "within_2cm": 0.285,
+  "by_task_median_cm": {
+   "4": 1.65,
+   "5": 2.89,
+   "6": 3.53,
+   "9": 2.27
+  },
+  "height_cm_median_by_task": {
+   "4": 16.4,
+   "5": 12.1,
+   "6": 6.1,
+   "9": 15.8
+  }
+ }
+}

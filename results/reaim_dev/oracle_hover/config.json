@@ -1,0 +1,31 @@
+{
+  "checkpoint": "models/last_r1/LaST-R1-RL/last-r1-rl-libero_object",
+  "suite": "libero_object",
+  "tasks": "1,2,3",
+  "trials": "0-19",
+  "parallel": 1,
+  "max_steps": 320,
+  "render": "egl",
+  "video": "all",
+  "strategy": "reaim",
+  "fixed_sequence": "return_home,return_home",
+  "max_recoveries": 2,
+  "reaim_source": "oracle",
+  "reaim_mode": "hover",
+  "reaim_coords": "norm1000",
+  "repeat_override": false,
+  "dtype": "fp16",
+  "init_dir": "configs/region_inits/r5_dev",
+  "out": "results/last_r1/reaim_dev/oracle_hover",
+  "perturbs": [
+    {
+      "kind": "none"
+    }
+  ],
+  "version": 3,
+  "initial_states": {
+    "libero_object_task1.npy": "ff9d94ed176303e4baae8b7d6deef766bcecfecfb1c4a0424d47e65a0fb8454e",
+    "libero_object_task2.npy": "8a9c035bfa670476121503982cec0c3c8d478e99ac8bdec47ae215e6643eedc4",
+    "libero_object_task3.npy": "bb4e33878b60c48ad95830fee108b79c2dce27950bc3c63d3b0432e528dd8982"
+  }
+}

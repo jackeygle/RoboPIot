@@ -1,0 +1,28 @@
+{
+  "checkpoint": "models/last_r1/LaST-R1-RL/last-r1-rl-libero_object",
+  "suite": "libero_object",
+  "tasks": "0,7,8",
+  "trials": "0-49",
+  "parallel": 1,
+  "max_steps": 320,
+  "render": "egl",
+  "video": "all",
+  "strategy": "fixed",
+  "fixed_sequence": "return_home,return_home",
+  "max_recoveries": 2,
+  "repeat_override": false,
+  "dtype": "fp16",
+  "init_dir": "configs/region_inits/r5",
+  "out": "results/last_r1/formal_r5/fixed",
+  "perturbs": [
+    {
+      "kind": "none"
+    }
+  ],
+  "version": 3,
+  "initial_states": {
+    "libero_object_task0.npy": "8d59ea117dad6bc46adfeb74aa6a9886762f0d3ffcfd615f845636c51456e971",
+    "libero_object_task7.npy": "f9b40a4347fd245d10e1c1f9aa74d194ce8ff000261e1e753f97c653a56a02fc",
+    "libero_object_task8.npy": "bc86c019b94aa660ea60897b54fb821346393a8525cdf7124a30319f999a6ccd"
+  }
+}
